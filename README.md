@@ -1,27 +1,34 @@
-## Hi, I'm François
+## Hi I'm fr4nsyz
 
-I'm a CS undergrad studying at the University of Alberta focusing on systems programming, cybersecurity, and AI.
+Honors CS undergrad studying at the University of Alberta focusing on systems programming, cybersecurity, and AI.
 
 ### Stuff I got paid for
 
-- Software Engineer Intern @ **IBM** → Cloud Native Security + AI Infrastructure
+| Org | Role | Focus |
+| --- | --- | --- |
+| <p align="center"><img src="https://fr4nsyz.github.io/assets/amd.svg" alt="AMD" height="16"></p> | Systems Software Engineer Intern (incoming) | GPU Systems Programming |
+| <p align="center"><img src="https://fr4nsyz.github.io/assets/ibm.svg" alt="IBM" height="16"></p> | Software Engineer Intern | Cloud Native Security & AI Infrastructure |
 
-### Stuff I didn't get paid for <sub>(but loved doing anyways)<sub/>
+### Stuff I didn't get paid for <sub>(but loved doing anyways)</sub>
 
-- Contributor to the **Cilium** project
-  - [PR #47497](https://github.com/cilium/cilium/pull/47497) → Fixed an IPAM bug, backporting proposed for v1.19–v1.20
-  - [PR #48992](https://github.com/cilium/cilium/pull/48992) → Replaced MD5 with FNV-1a for Hubble config change detection
- 
-- Built an **[Experimental EDR](https://github.com/fr4nsyz/KernelHarbor)** with syscall monitoring + RAG analysis called with friends from TrendAI, AMD, and more!
+| Organization | Role |
+| --- | --- |
+| [**Cilium**](https://cilium.io) (PRs can be found on my website) | Contributor |
+| [**UAlberta Cybersecurity Club**](https://ucsc-ualberta.github.io/site) | VP External |
+| [**UAlberta Artificial Intelligence Society**](https://uais.dev) | Developer |
 
-- VP External @ [**UAlberta's Cybersecurity Club**](https://github.com/UCSC-UAlberta)
-- Developer @ [**UAlberta's Artificial Intelligence Society**](https://github.com/undergraduateartificialintelligenceclub)
+### Stuff I write
 
-### Writing / Notes
-- [fr4nsyz.github.io](https://fr4nsyz.github.io) → deep dives on whatever rabbit holes I decide to go down.
+&emsp;[fr4nsyz.github.io](https://fr4nsyz.github.io) → deep dives on whatever rabbit holes I decide to go down.
+
+### Stuff I like
+
+![C++](https://img.shields.io/badge/c++-%231e1e2e?style=for-the-badge&logo=c%2B%2B&logoColor=89b4fa)
+![Go](https://img.shields.io/badge/go-%231e1e2e?style=for-the-badge&logo=go&logoColor=89b4fa)
+![Python](https://img.shields.io/badge/python-%231e1e2e?style=for-the-badge&logo=python&logoColor=89b4fa)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%231e1e2e?style=for-the-badge&logo=kubernetes&logoColor=89b4fa)
+![Linux](https://img.shields.io/badge/linux-%231e1e2e?style=for-the-badge&logo=linux&logoColor=89b4fa)
 
 ----
-
-Fun fact: I'm not disorganized... I just like keeping everything in the L1 cache :D
 
 <img src="https://fr4nsyz.github.io/img/forever-a-void-pointer.gif" width="100%" alt="Forever a void pointer">
