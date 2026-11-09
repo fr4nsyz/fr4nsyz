@@ -15,7 +15,7 @@ Honors CS undergrad studying at the University of Alberta focusing on systems pr
 | --- | --- |
 | [**Cilium**](https://cilium.io) (PRs can be found on my website) | Contributor |
 | [**UAlberta Cybersecurity Club**](https://ucsc-ualberta.github.io/site) | VP External |
-| [**UAlberta Artificial Intelligence Society**](https://uais.dev) | Developer |
+| [**UAlberta Artificial Intelligence Society**](https://uais.dev) | Dev |
 
 ### Stuff I write
 
@@ -31,4 +31,4 @@ Honors CS undergrad studying at the University of Alberta focusing on systems pr
 
 ----
 
-<img src="https://fr4nsyz.github.io/img/forever-a-void-pointer.gif" width="100%" alt="Forever a void pointer">
+<img src="https://fr4nsyz.github.io/assets/forever-void-pointer.gif" width="100%" alt="Forever a void pointer">
